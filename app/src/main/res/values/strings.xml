@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Island One UI</string>
+    <string name="channel_name">Островок</string>
+    <string name="notif_title">Island One UI работает</string>
+    <string name="notif_text">Островок отображается вокруг камеры</string>
+    <string name="action_turn_off">Выключить</string>
+    <string name="tile_label">Островок</string>
+
+    <string name="island_toggle_title">Островок</string>
+    <string name="island_toggle_subtitle">Показывать островок вокруг камеры</string>
+    <string name="island_toggle_label">Раскрыть или свернуть островок</string>
+
+    <string name="perm_overlay_title">Нужно разрешение</string>
+    <string name="perm_overlay_text">Разрешите показ поверх других приложений, иначе островок не появится. Если переключатель в системных настройках неактивен (APK установлена не из магазина): откройте «Сведения о приложении», нажмите ⋮ и выберите «Разрешить ограниченные настройки», затем вернитесь сюда.</string>
+    <string name="perm_overlay_button">Открыть разрешение</string>
+    <string name="perm_details_button">Сведения о приложении</string>
+
+    <string name="battery_title">Энергосбережение</string>
+    <string name="battery_text">One UI может остановить службу островка в фоне. Добавьте приложение в исключения оптимизации батареи.</string>
+    <string name="battery_button">Открыть настройки батареи</string>
+
+    <string name="section_position">Положение и размер</string>
+    <string name="auto_cutout_title">Определять камеру автоматически</string>
+    <string name="auto_cutout_subtitle">Высота и положение берутся из геометрии выреза экрана</string>
+    <string name="manual_only_hint">Высота доступна при отключённом автоопределении</string>
+    <string name="slider_width">Ширина капсулы</string>
+    <string name="slider_height">Высота капсулы</string>
+    <string name="slider_offset">Смещение по вертикали</string>
+
+    <string name="section_look">Внешний вид</string>
+    <string name="slider_corner">Скругление в раскрытом виде</string>
+    <string name="color_title">Цвет</string>
+    <string name="color_black">Чёрный</string>
+    <string name="color_graphite">Графит</string>
+    <string name="color_navy">Тёмно-синий</string>
+    <string name="color_wine">Бордовый</string>
+
+    <string name="section_behavior">Поведение</string>
+    <string name="slider_collapse">Автосворачивание</string>
+    <string name="collapse_never">никогда</string>
+    <string name="seconds_format">%1$d с</string>
+    <string name="dp_format">%1$d dp</string>
+    <string name="autostart_title">Запуск после перезагрузки</string>
+    <string name="autostart_subtitle">Включать островок при загрузке телефона</string>
+    <string name="landscape_note">В альбомной ориентации островок скрывается.</string>
+
+    <string name="battery_format">Батарея %1$d%%</string>
+    <string name="battery_charging_format">Заряжается %1$d%%</string>
+</resources>
